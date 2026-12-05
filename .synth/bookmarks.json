@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-chrysocephalum-apiculatum",
+      "url": "https://id.biodiversity.org.au/taxon/apni/51742837",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Chrysocephalum apiculatum"
+    },
+    {
+      "id": "gbif-chrysocephalum-apiculatum",
+      "url": "https://www.gbif.org/species/3150895",
+      "kind": "page",
+      "title": "GBIF - Chrysocephalum apiculatum (Labill.) Steetz"
+    },
+    {
+      "id": "ala-chrysocephalum-apiculatum",
+      "url": "https://bie.ala.org.au/search?q=Chrysocephalum+apiculatum",
+      "kind": "page",
+      "title": "ALA species page search - Chrysocephalum apiculatum"
+    },
+    {
+      "id": "vicflora-chrysocephalum-apiculatum",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Chrysocephalum+apiculatum",
+      "kind": "page",
+      "title": "VicFlora - Chrysocephalum apiculatum"
+    },
+    {
+      "id": "plantnet-chrysocephalum-apiculatum",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Chrysocephalum+apiculatum",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Chrysocephalum apiculatum"
+    },
+    {
+      "id": "austraits-chrysocephalum-apiculatum",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-chrysocephalum-apiculatum",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Chrysocephalum%20apiculatum%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
